@@ -1,0 +1,6 @@
+ctrl+shift+a
+ctrl+shift+q
+ctrl+shift+1
+scroll
+rmb
+enter

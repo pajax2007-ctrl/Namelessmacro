@@ -600,7 +600,13 @@ def edit2(event):
         "control": "Control_L",
         "shift": "Shift_L",
         "alt": "Alt_L" }
-         
+        if entry.get() in klawisze:
+            keybinderror = tk.messagebox.askretrycancel(icon="warning",title="There can only be one",message=f"This keybind is already assigned to something else")
+            if keybinderror:
+                entry.focus_set()
+            else:
+                entry.destroy()
+            return
         piaskowniaca = tk.Frame(okno)
         for i in entry.get().split("+"):
             n = konwersja_odwrotna(i)

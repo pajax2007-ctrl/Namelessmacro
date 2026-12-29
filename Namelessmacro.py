@@ -517,10 +517,10 @@ def hold_delay_label():
 
 
     if zmiana.get():
-        delaytext.config(text="holdtime")
+        delaytext.config(text="Holdtime")
         checkboxtext.grid()
     else:
-        delaytext.config(text="delay")
+        delaytext.config(text="Delay")
         checkboxtext.grid_remove()
 
 def sprawdz_klik():
@@ -675,7 +675,7 @@ label1.grid(row="0",column="2")
 label = tk.Label(lewa, text="none",width="10",bg="#424242",fg="#E6E6E6",font=("Consolas",26))
 label.grid(row="1",column="2")
 
-delaytext = tk.Label(lewa,text="delay",width="6",bg="#424242",fg="#A59999",font=("Arial",20))
+delaytext = tk.Label(lewa,text="Delay",width="6",bg="#424242",fg="#A59999",font=("Arial",20))
 delaytext.grid(row="0",column="1")
 
 delaytext2 = tk.Label(lewa,text="current delay",width="12",bg="#424242",fg="#A59999",font=("Arial",20))

@@ -1,1 +1,1 @@
-test
+<img src="screenshot.png>

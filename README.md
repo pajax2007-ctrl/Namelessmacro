@@ -4,7 +4,7 @@
     </br>
     <h1>Download</h1>
     <a href=https://github.com/pajax2007-ctrl/Namelessmacro/releases/tag/v1.0.0>Latest release</a>
-    <p>To run with "python Namelessmacro" you need to download libraries</br>from libraries.txt using "pip install -r libraries.txt"</p>
+    <p>To run with "python Namelessmacro.py" you need to download libraries</br>from libraries.txt using "pip install -r libraries.txt"</p>
     </br>
     <h1>Instructions</h1>
     <p>1. Click "?" button to edit keybinds<p>
